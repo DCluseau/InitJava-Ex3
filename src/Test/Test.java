@@ -51,8 +51,8 @@ public class Test {
 				parite = "pair";
 			}else{
 				parite = "impair";
-				System.out.println(nb + " " + positif + " et " + parite);
 			}
+			System.out.println(nb + " " + positif + " et " + parite);
 		}
 	}
 }
