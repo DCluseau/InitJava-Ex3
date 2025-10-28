@@ -22,6 +22,7 @@ public class Test {
 		        at Test.main(Test.java:19)
 		"
 		Dans ce cas-ci, le programme attend un numérique mais on a entré une lettre. Pour régler ce problème, il faudrait utiliser un try...catch et redemander le nombre jusqu'à ce qu'une valeur correcte soit entrée. Si on ne peut pas utiliser un try catch, on peut faire en sorte que le programme teste si le String est numérique. Si oui, on continue le programme, sinon, on redemande d'entrer un nombre.
+		D'après plusieurs solutions, on peut utiliser Scanner.hasNextInt(), ou encore char() pour tester si ce qui est entré est un entier
 		 */
 		
 		// Au démarrage du programme, on vérifie si il y a un argument
