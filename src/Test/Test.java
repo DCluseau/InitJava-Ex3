@@ -5,6 +5,7 @@ import java.util.Scanner;
 public class Test {
 
 	public static void main(String[] args) {
+		// Init chaque variable
 		int nb = 0;
 		String nbin = "";
 		String parite = new String();
@@ -36,6 +37,7 @@ public class Test {
 			tabnbin.add(nbin);
 			scan.close();
 		}
+		// Pour chaque ligne de la liste, on teste si c'est positif puis si c'est pair puis on affiche le résultat
 		for(String nbint : tabnbin) {
 			nb = Integer.parseInt(nbint);
 			if(nb > 0){
